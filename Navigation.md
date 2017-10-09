@@ -24,6 +24,13 @@ Sur cette page vous apprendrez comment intégrer la barre de navigation incluse 
 	</script>
 </head>
 <body>
+	<!-- Votre contenu ici -->
+</body>
+</html>
+
+```
+2. Ensuite, ajouter ces lignes de code, qui feront apparaître la barre de navigation
+```html
 	<nav>
 		<ul class="nav-left">
 			<li>Page d'exemple</li>
@@ -38,7 +45,6 @@ Sur cette page vous apprendrez comment intégrer la barre de navigation incluse 
 		<li class="pull" onclick="myFunction()">☰</li>
 		</ul>
 	</nav>
-</body>
-</html>
 
 ```
+3. Vous pouvez à présent la personnaliser à votre convenance, en changeant le nom des pages ! 
