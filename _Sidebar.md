@@ -1,6 +1,4 @@
-1. Navigation
-2. Typographie
-3. Boutons
-4. Images
-5. Formulaires
-6. Tableaux
+Pages consultables sur la [page GitHub](https://albchr.github.io/easycss) : 
+
+1. Éléments & modules
+2. Page d'exemple
